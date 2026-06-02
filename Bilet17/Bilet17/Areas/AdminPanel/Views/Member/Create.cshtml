@@ -1,0 +1,36 @@
+﻿@using Bilet17.Areas.AdminPanel.ViewModel
+
+@model CreateVM
+<div class="col-md-6 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Create Table</h4>
+          
+            <form class="forms-sample" method="post">
+                <div class="form-group">
+                    <label asp-for="ImageURL">ImageURL</label>
+                    <input type="text" class="form-control" asp-for="ImageURL" placeholder="Username">
+                    <span asp-validation-for="ImageURL"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Name">Name</label>
+                    <input type="text" class="form-control" asp-for="Name" placeholder="Name">
+                    <span asp-validation-for="Name"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Title">Title</label>
+                    <input type="text" class="form-control" asp-for="Title" placeholder="Title">
+                    <span asp-validation-for="Title"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Description">Description </label>
+                    <input type="text" class="form-control" asp-for="Description" placeholder="Description">
+                    <span asp-validation-for="Description"></span>
+                </div>
+             
+                <button type="submit" class="btn btn-primary me-2" asp-controller="Member" >Submit</button>
+                <button class="btn btn-light">Cancel</button>
+            </form>
+        </div>
+    </div>
+</div>
